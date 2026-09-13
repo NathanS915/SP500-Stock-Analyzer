@@ -1,3 +1,8 @@
+# S&P 500 Stock Screener (July 2025)
+# Pulls the S&P 500 constituent list from Wikipedia and fetches company financials
+# via yfinance. Results are cached to stock_cache.csv after the first run.
+# Usage: run the script, then enter a ticker or "sort by <metric>".
+
 #REQUIRED PACKAGES: YFINANCE, PANDAS, LXML
 import os
 import yfinance as yf
